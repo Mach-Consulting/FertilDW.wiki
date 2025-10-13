@@ -10,5 +10,8 @@ Construcción DW para Fertil Suma (aplicación billetera).
     - Movimientos - Fecha
     - Cuenta corriente - Fecha
     - Cobros Link - Fecha y Fecha de Pago
+- Dimensiones sin cambios: Sucursales. Tipo de pago. Tipo de mov (truncate - redo porque no tiene clave), Estados de mov.
+- Carga de otras fuentes (Excel): Descripcion de Tipo de Movimientos, Movimientos Manual.
+- Carga de otras fuentes (script): Filtrado de movimientos.
 - Luego de la carga completa (truncate e insert) a la base de Staging se ejecutan los procesos que crean las dimensiones.
-- Sucursales de Usuarios: Se combinan Domicilios, ciudades, sucursales y usuarios para generar DimUsuarios y DimSucursales.
+  - Sucursales de Usuarios: Se combinan Domicilios, Ciudades y Usuarios para generar DimUsuarios y determinar la sucursal del usuario.
