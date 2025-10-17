@@ -10,7 +10,7 @@ Construcción DW para Fertil Suma (aplicación billetera).
     - Movimientos - Fecha
     - Cuenta corriente - Fecha
     - Cobros Link - Fecha y Fecha de Pago
-- Dimensiones sin cambios: Sucursales. Tipo de pago. Tipo de mov (truncate - redo porque no tiene clave), Estados de mov, Transferencias y Cta Cte.
+- Dimensiones sin cambios: Sucursales. Tipo de pago. Tipo de mov (truncate - redo porque no tiene clave), Estados de mov, Transferencias y Cta Cte, Telefonos, Usuarios Aprobación, Verificación Telefonos.
 - Filtrados menores: Cobros QR y Cobros Link son filtrados para excluir cobros no confirmados.
 - Carga de otras fuentes (script): Filtrado de movimientos. Debido a la exclusión de movimientos de prueba, la consulta para traer los movimientos que importan se trae desde un script .sql.
 - Carga de otras fuentes (Excel): Descripcion de Tipo de Movimientos, Movimientos Manual.
