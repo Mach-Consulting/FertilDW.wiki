@@ -16,3 +16,6 @@ Construcción DW para Fertil Suma (aplicación billetera).
 - Carga de otras fuentes (Excel): Descripcion de Tipo de Movimientos, Movimientos Manual y Estados de Activación Telefono (Activo Teléfono).
 - Luego de la carga completa (truncate e insert) a la base de Staging se ejecutan los procesos que crean las dimensiones.
   - Sucursales de Usuarios: Se combinan Domicilios, Ciudades y Usuarios para generar DimUsuarios y determinar la sucursal del usuario.
+  - Saldos acumulados por clientes.
+  - Tipificacion del estado de validación de teléfonos según datos del usuario.
+  - Vinculación de las tarjetas a los usuarios según el domicilio.
