@@ -13,4 +13,4 @@ En la descripción de cada tabla se indicará el tipo de recarga realizada por e
 
 | Tabla | Tipo de recarga | Transformaciones |
 | :--- | :--- | :--- |
-| [AJUSTES_SALDOS](../tables/Staging.md#table-dboajustes_saldos)  | Periodíca sobre campo _FECHA_. | Conversiones por incompatibilidad entre tipos: <small> <br> - NOMBRE_CLIENTE: Unicode string [DT_WSTR] <br> - NOMBRE:Unicode string [DT_WSTR]<br> - NOMBRE_SUCURSAL: Unicode string [DT_WSTR] </small> |
+| [AJUSTES_SALDOS](../tables/Staging#table-dboajustes_saldos)  | Periodíca sobre campo _FECHA_. | Conversiones por incompatibilidad entre tipos: <small> <br> - NOMBRE_CLIENTE: Unicode string [DT_WSTR] <br> - NOMBRE:Unicode string [DT_WSTR]<br> - NOMBRE_SUCURSAL: Unicode string [DT_WSTR] </small> |
