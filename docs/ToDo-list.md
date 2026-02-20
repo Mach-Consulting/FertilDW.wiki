@@ -1,0 +1,2 @@
+* Incorporar Qlik Sense como capa superior del stack tecnológico y documentar la dependencia de cada tablero con las dimensiones y tablas de hechos.
+* Unificar fechas con dimensiones (DimDate y DimTime)
