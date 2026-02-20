@@ -1,27 +1,27 @@
 ### 🏗️ Arquitectura
-* [[Home|🏠 Inicio]]
-* [[Data-Dictionary-DW|📖 Diccionario de Datos]]
+* 🏠[[Inicio|Home]]
+* 📖[[Diccionario de Datos|Data-Dictionary-DW]]
 
 ---
 
 ### 📥 Capas de Datos
 * **Staging**
-    * [[Data-Dictionary-Staging|Diccionario de Datos]]
+    * [[Diccionario de Datos|Data-Dictionary-Staging]]
 * **DW**
-    * [[Data-Dictionary-DW#dimensiones-dim|Dimensiones (Dims)]]
-    * [[Data-Dictionary-DW#hechos-facts|Hechos (Facts)]]
-    * [[Vistas-de-Negocio|Vistas Semánticas]]
+    * [[Dimensiones (Dims)|Data-Dictionary-DW#dimensiones-dim]]
+    * [[Hechos (Facts)|Data-Dictionary-DW#hechos-facts]]
+    * [[Vistas Semánticas|Vistas-de-Negocio]]
 
 ---
 
 ### ⚙️ Procesos ETL/ELT
-* [[ETL-Process|Transformaciones]]
+* [[Transformaciones|ETL-Process]]
 
 ---
 
 ### 📑 Guías y Estándares
-* [[SQL-Style|Estilo SQL]]
-* [[Star-Style|Estilo Arquitectura]]
-* [[FAQ|Preguntas Frecuentes]]
+* [[Estilo SQL|SQL-Style]]
+* [[Estilo Arquitectura|Star-Style|]]
+* [[Preguntas Frecuentes|FAQ]]
 
 ---
