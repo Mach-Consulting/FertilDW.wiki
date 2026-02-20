@@ -7,6 +7,6 @@ Primero armaremos un catálogo según el origen de la tabla.
 
 | Tabla | Descripción | Módulos |
 | :--- | :--- | :--- |
-| [[Staging#table-dboajustes_saldos \| AJUSTES_SALDOS]] | Importes de ajuste detallados por liquidación del cliente. | Ingresos Clientes |
-| [[Staging#table-dbodebcre_prestamos \| DEBCRE_PRESTAMOS]]  | Importes de débitos y créditos detallados por cliente. | Ingresos Clientes |
-| [[Staging#table-dbocargos_prestamos_dvto \| CARGOS_PRESTAMOS_DVTO]] | Importes de débitos y créditos detallados por cliente. | Ingresos Clientes |
+| [AJUSTES_SALDOS](Staging#table-dboajustes_saldos) | Importes de ajuste detallados por liquidación del cliente. | Ingresos Clientes |
+| [DEBCRE_PRESTAMOS](Staging#table-dbodebcre_prestamos) | Importes de débitos y créditos detallados por cliente. | Ingresos Clientes |
+| [CARGOS_PRESTAMOS_DVTO](Staging#table-dbocargos_prestamos_dvto) | Importes de débitos y créditos detallados por cliente. | Ingresos Clientes |
