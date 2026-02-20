@@ -25,9 +25,9 @@ A continuación se listan las fuentes de datos de las cuáles se alimenta el Dat
 
 | Sección | Descripción | Enlace |
 | :--- | :--- | :--- |
-| **Diccionario de Datos de DW** | Definición de tablas, campos y tipos de datos para la capa de DW. | [Ver Diccionario de Datos de DW](sections/Data-Dictionary-DW) |
-| **Diccionario de Datos de Staging** | Definición de origenes y listado de tablas con su propósito para la capa de Staging. | [Ver Diccionario de Datos de Staging](sections/Data-Dictionary-Staging) |
-| **Procesos ETL/ELT** | Documentación de transformaciones para convertir los datos de la capa de Staging en la información provista por la capa de DW. | [Ver Procesos ETL/ELT](sections/ETL-Process) |
+| **Diccionario de Datos de DW** | Definición de tablas, campos y tipos de datos para la capa de DW. | [Ver Diccionario de Datos de DW](Data-Dictionary-DW) |
+| **Diccionario de Datos de Staging** | Definición de origenes y listado de tablas con su propósito para la capa de Staging. | [Ver Diccionario de Datos de Staging](Data-Dictionary-Staging) |
+| **Procesos ETL/ELT** | Documentación de transformaciones para convertir los datos de la capa de Staging en la información provista por la capa de DW. | [Ver Procesos ETL/ELT](ETL-Process) |
 
 ---
 
