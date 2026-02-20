@@ -27,10 +27,10 @@ _Procesa las distintas tablas de importes que afectan los ingresos del cliente. 
 | `Total_Cargos_Prestamos_Punit` | float  | CARGOS_PRESTAMOS_PUNIT | <small>Campo punitorios.</small>|
 | `Total_Cargos_Prestamos_Otorgamiento` | float  | CARGOS_PRESTAMOS_OTORGAMIENTO | <small>Campo cargo otorgamiento.</small>|
 | `Total_Cargos_Prestamos_Dvto` | float  | CARGOS_PRESTAMOS_DVTO | <small>Suma de campos de importes.</small> |
-| `Total_Debcre_Prestamos` | float  | [DEBCRE_PRESTAMOS](../tables/Staging#table-dbodebcre_prestamos) | <small>Suma de campos de importes.</small> |
+| `Total_Debcre_Prestamos` | float  | [DEBCRE_PRESTAMOS](../Staging#table-dbodebcre_prestamos) | <small>Suma de campos de importes.</small> |
 | `Total_Cargos_Refinanciacion` | float  | CARGOS_REFINANCIACION | <small>Suma de campos de importes.</small> |
 | `Total_Cargos_Refinanciacion2` | float  | CARGOS_REFINANCIACION2 | <small>Suma de campos de importes.</small> |
-| `Total_Ajustes_Saldos` | numeric(11,2)  | [AJUSTES_SALDOS](../tables/Staging#table-dboajustes_saldos) | <small>Suma de importe e iva pero marcado como debe (signo negativo). Restringido a ID_DEBITOS_CREDITOS distintos de (150, 302, 361, 382).</small> |
+| `Total_Ajustes_Saldos` | numeric(11,2)  | [AJUSTES_SALDOS](../Staging#table-dboajustes_saldos) | <small>Suma de importe e iva pero marcado como debe (signo negativo). Restringido a ID_DEBITOS_CREDITOS distintos de (150, 302, 361, 382).</small> |
 | `Tipo` | varchar(29) | | <small>Tipificación según origen del total.</small> |
 
 ---
