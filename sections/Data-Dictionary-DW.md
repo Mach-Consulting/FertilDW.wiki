@@ -14,7 +14,7 @@ Siguiendo el esquema de estrella, para cada tabla, se presentan las columnas, co
 ### Tabla: `FactIngresosClientes`
 _Procesa las distintas tablas de importes que afectan los ingresos del cliente. Acumula los totales por origen de los importes._
 
-![img](../diagrams/FactIngresosClientes.svg)
+![img](FactIngresosClientes.svg)
 
 | Columna | Tipo | Fuente/Tabla origen | Comentario |
 | :--- | :--- | :--- | :--- |
