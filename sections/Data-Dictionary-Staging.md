@@ -9,3 +9,4 @@ Primero armaremos un catálogo según el origen de la tabla.
 | :--- | :--- | :--- |
 | [AJUSTES_SALDOS](../tables/Staging.md#table-dboajustes_saldos)  | Importes de ajuste detallados por liquidación del cliente. | Ingresos Clientes |
 | [DEBCRE_PRESTAMOS](../tables/Staging.md#table-dbodebcre_prestamos)  | Importes de débitos y créditos detallados por cliente. | Ingresos Clientes |
+| [CARGOS_PRESTAMOS_DVTO](../tables/Staging.md#table-dbocargos_prestamos_dvto)  | Importes de débitos y créditos detallados por cliente. | Ingresos Clientes |

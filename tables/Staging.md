@@ -82,6 +82,32 @@
 
 </small>
 
+### Table dbo.CARGOS_PRESTAMOS_DVTO 
+<small>
+
+|Name |Data Type |Related Table |Related Key |
+|---|---|---|---|
+| ID\_CLIENTE | numeric(10,0)  | [CLIENTE](#tabla-cliente) | ID |
+| FECHA| datetime  |
+| ID\_SUCURSAL| numeric(10,0)  | [SUCURSALES](#tabla-sucursal)| ID|
+| NOMBRE\_CLIENTE| varchar(81) | | |
+| NOMBRE\_SUCURSAL| varchar(60)| | | 
+| MANTENIMIENTO\_CUENTA| float  | | |
+| COMISION\_CANCELACION| float  | | |
+| CARGO\_MORA| float  | | |
+| COMISION\_CANCELACION\_RENO| float  | | |
+| PTOVEN| float  | | |
+| FACTURA| float  | | |
+| NUM\_DEVENGAMIENTO| numeric(10,0)  | | |
+| VENCIMIENTO| datetime  | | |
+| TIPO| varchar(10) | | |
+| TIPO\_CAN| varchar(20) | | |
+| ID\_EMPRESA| numeric(10,0)  | [EMPRESA](#tabla-empresa)| ID| | |
+| CODOP| numeric(10,0)  | | |
+| NUMOP| numeric(10,0)  | | |
+
+</small>
+
 ### Table dbo.DEBCRE_PRESTAMOS 
 <small>
 
@@ -114,27 +140,9 @@
 
 </small>
 
-### Table dbo.CARGOS_PRESTAMOS_DVTO 
-|Idx |Name |Data Type |
-|---|---|---|
-|  | ID\_CLIENTE| numeric(10,0)  |
-|  | FECHA| datetime  |
-|  | ID\_SUCURSAL| numeric(10,0)  |
-|  | NOMBRE\_CLIENTE| varchar(81) COLLATE Latin1\_General\_CI\_AS |
-|  | NOMBRE\_SUCURSAL| varchar(60) COLLATE Latin1\_General\_CI\_AS |
-|  | MANTENIMIENTO\_CUENTA| float  |
-|  | COMISION\_CANCELACION| float  |
-|  | CARGO\_MORA| float  |
-|  | COMISION\_CANCELACION\_RENO| float  |
-|  | PTOVEN| float  |
-|  | FACTURA| float  |
-|  | NUM\_DEVENGAMIENTO| numeric(10,0)  |
-|  | VENCIMIENTO| datetime  |
-|  | TIPO| varchar(10) COLLATE Latin1\_General\_CI\_AS |
-|  | TIPO\_CAN| varchar(20) COLLATE Latin1\_General\_CI\_AS |
-|  | ID\_EMPRESA| numeric(10,0)  |
-|  | CODOP| numeric(10,0)  |
-|  | NUMOP| numeric(10,0)  |
+
+
+
 
 
 
